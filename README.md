@@ -68,17 +68,11 @@ The `/2` represents the average case — an attacker finds the password halfway 
 
 ## How to Run
 
-1. Download `password-strength-checker.html`
+1. Download `Password Checker.html`
 2. Open it in any browser
 3. Start typing a password
 
 No setup, no install, no server needed.
-
----
-
-## Project Context
-
-This project is part of my **Target 🔥 Project** — a 3-month self-driven roadmap to become job-ready in penetration testing by May 2026. The goal was to build something that demonstrates real understanding of attack mechanics, not just surface-level password validation.
 
 ---
 
